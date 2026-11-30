@@ -1,0 +1,23 @@
+# Build and IDE output
+**/bin/
+**/obj/
+**/.vs/
+**/.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+# Local and deployment secrets
+**/Properties/PublishProfiles/
+**/Properties/ServiceDependencies/
+**/appsettings.Local.json
+.env
+.env.*
+!.env.example
+*.pfx
+*.publishsettings
+*.pubxml
+*.pubxml.user
+# OS files
+.DS_Store
+Thumbs.db
